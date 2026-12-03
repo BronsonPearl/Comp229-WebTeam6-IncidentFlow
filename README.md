@@ -8,10 +8,10 @@
 
 | Member | Project role |
 | --- | --- |
-| Ivan Seck Ali | To be confirmed by team |
+| Ivan Seck Ali | Project Coordinator & Lead Developer |
 | Robel Teffera | To be confirmed by team |
-| Ryan Sunil | To be confirmed by team |
-| Bronson Pearl | To be confirmed by team |
+| Ryan Sunil | QA Testing & Testing Automation|
+| Bronson Pearl | Cloud Deployment & Administration |
 
 ## Technology stack
 
