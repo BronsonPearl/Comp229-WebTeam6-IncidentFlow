@@ -3,7 +3,7 @@
 
 ## 1. Project Information
 
-- Course: COMP 229 – Web Application Development
+- Course: COMP 229
 - Project: IncidentFlow – Incident Management Platform
 - Team: Web Team 6
 - Team Member: Ryan Sunil
@@ -12,13 +12,9 @@
 
 ## 2. Testing Objectives
 
-The objective of testing was to verify the functionality,
-reliability, security, and usability of the IncidentFlow
-application before final submission.
+The testing objective was to confirm the functionality, dependability, security and usability before final submission.
 
-Testing focused on authentication, role-based access,
-incident management, input validation, search functionality,
-and incident resolution workflows.
+The main areas of testing were authentication, role based access, incidient mangement, search functionality, and insident resolution.
 
 ## 3. Testing Environment
 
@@ -34,9 +30,7 @@ and incident resolution workflows.
 - AI-Assisted Testing: Cypress cy.prompt()
 - Performance Testing: Google Lighthouse
 
-A separate local MongoDB database was used for development
-and end-to-end testing. API tests used an isolated temporary
-MongoDB instance.
+For development and end to end testing, a different local MongoDB database was utalized. I used an isolated temporary MongoDB instance for API testing.
 
 ## 4. Automated Testing Results
 
@@ -81,8 +75,7 @@ Result: 9 out of 9 tests passed.
 
 ### 4.3 Backend API Testing
 
-The API tests verified authentication, user management,
-and incident management functionality.
+API testing helped verify authentication, user management and incident management for API testing.
 
 | API Category | Passed |
 |---|---:|
@@ -91,15 +84,13 @@ and incident management functionality.
 | Incident Management | 13 |
 | Total | 21 |
 
-An isolated MongoDB Memory Server instance was used
-to protect existing development data.
+To safeguard existing development data, an isolated MongoDB Memory Server was utalized.
 
 Result: 21 out of 21 tests passed.
 
 ### 4.4 End-to-End Testing
 
-Cypress was used to verify complete application workflows
-through automated browser interactions.
+Cypress was utalized to use automated browser interactions to test entire application workflows.
 
 | Test File | Passed | Failed |
 |---|---:|---:|
@@ -123,8 +114,7 @@ Result: All four Cypress specifications passed.
 
 ## 5. Cypress Studio Testing
 
-Cypress Studio was used to record browser interactions
-for the public incident search workflow.
+Cypress studio was used for recording browser interactions for public incident search workflow
 
 The recorded workflow included:
 
@@ -133,16 +123,13 @@ The recorded workflow included:
 3. Selecting the incident search field.
 4. Searching for Wi-Fi incidents.
 
-The recorded test was improved by manually adding
-assertions to verify that the expected incident was
-visible and that only one result was returned.
+The record tests were improved by manualy adding assertions to confirm that the intended incident was visible and that just one result was returned.
 
-The improved test was executed separately and passed.
+The improved test was executed independently and passed.
 
 ## 6. AI-Assisted Testing
 
-Cypress cy.prompt() was used to generate automated
-test steps from natural-language instructions.
+Natural language instructions were converted into automated test steps using Cypress's cy.prompt() function.
 
 The AI prompt instructed Cypress to:
 
@@ -153,24 +140,18 @@ The AI prompt instructed Cypress to:
 
 The AI-generated workflow executed successfully.
 
-The generated JavaScript code was exported and saved
-in cypress/e2e/ai-prompt-search.cy.js.
+The generated JavaScipt code was saved in cypress/e2e/ai-prompt-search.cy.js. after being exported.
 
-The static test was then executed independently to
-verify that the generated code worked without requiring
-another AI prompt execution.
+After that, a static test was run on its own to confirm that the created code functioned without the need for additional AI prompt.
 
 Result: AI-generated test passed.
 
-Cypress Studio AI assertion recommendations could not
-be used successfully during testing. The cy.prompt()
-feature was used as an alternative AI-assisted testing
+During testing, Cypress Studio AI assertion recommendations could be effectively utalized.The cy.prompt() feature was used as an alternative AI-assisted testing
 method.
 
 ## 7. Regression Testing
 
-Regression testing was performed after upgrading Cypress
-and introducing the new automated test files.
+After updating Cypress and adding the new automated test files, we carried out the regression testing.
 
 The regression cycle included:
 
@@ -181,24 +162,19 @@ The regression cycle included:
 
 All 44 automated tests passed with zero failures.
 
-Following the full regression run, the Studio-recorded
-test was improved with explicit assertions and passed
-an additional individual test run.
+The studio recorded test was enhanced with clear assertions and passed a second individual test run after the full regression run.
 
 ## 8. Issues Encountered and Resolutions
 
 ### Port 5000 Conflict
 
-The backend initially failed to start because port 5000
-was occupied by a macOS system service.
+Since macOS system service was using port 5000, the backend first failed at start.
 
-The port conflict was resolved, allowing the backend
-and frontend to communicate successfully.
+The frontend and backend were able to sucessfully communicate after the port conflict was fixed.
 
 ### Missing Cypress Support File
 
-Cypress initially failed because the expected support
-file was missing.
+Cypress initally failed due to the expected support file was missing.
 
 The Cypress configuration was updated with:
 
@@ -211,22 +187,18 @@ This resolved the configuration error.
 Cypress was upgraded to version 15.21.1 to support
 AI-assisted testing functionality.
 
-Existing automated tests were executed successfully
-after the upgrade.
+Following the upgrade, the automated tests that were already in place ran sucessfully.
 
 ### Cypress Environment Variable Warning
 
-Cypress displayed a non-blocking security and
+Cypress showed a non-blocking security and
 deprecation warning related to Cypress.env().
 
-Migrating sensitive environment variables to the
-recommended API is suggested as a future improvement.
+Future improvements include moving critical enviornment variables to the suggested API.
 
 ### Cypress Studio AI Assertions
 
-AI assertion recommendations repeatedly became disabled.
-The issue remained unresolved, so cy.prompt() was used
-to generate and verify an AI-assisted test instead.
+Recommendations for AI assertions were repeatedly turning disabled. Since the problem presistedl an AI assisted test was created and verified using cy.prompt().
 
 ## 9. Production Build Verification
 
@@ -236,10 +208,7 @@ The React frontend production build was executed using:
 
 The build completed successfully.
 
-A non-blocking warning identified a module that was
-both statically and dynamically imported. Reviewing
-the import structure is recommended for future
-optimization.
+A non blocking warning found a module that was imported both statically and dynamically. For fututre opimization, I recommend reviewing the import structure.
 
 ## 10. Individual Contributions
 
@@ -285,18 +254,10 @@ Supporting evidence includes:
 
 ## 13. Conclusion
 
-IncidentFlow successfully passed all 44 automated tests
-during the full regression testing cycle.
+Throughout the whole regression cycle, IncidentFlow passed all 44 automated tests.
 
-Testing demonstrated that the covered authentication,
-authorization, incident management, and public search
-workflows operated as expected.
+Testing shows that the covered authentication, authorization, incident management and public search workflows performs as expected.
 
-The additional Cypress Studio and AI-generated tests
-expanded automated test coverage. The successful
-production build and regression results provide
-supporting evidence of application stability within
-the tested scope.
+Cypress and AI generated tests increased automated test coverage. Supporting evidence of the application stability within the tested scope is provided by the sucessful production build and regressing results.
 
-Further improvements are recommended to expand coverage,
-address configuration warnings, and optimize performance.
+Futher improvements are advised to increase coverage, handle configuration warnings, and maximize speed and optimze performance.
