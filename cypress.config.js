@@ -18,6 +18,7 @@ export default defineConfig({
   e2e: {
     // local dev by default, or the deployed URL from the environment
     baseUrl: process.env.CYPRESS_BASE_URL || 'http://localhost:5173',
+    supportFile: false,
     video: true,   // records a video of each run
     viewportWidth: 1366,
     viewportHeight: 860,
