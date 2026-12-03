@@ -8,10 +8,10 @@
 
 | Member | Project role |
 | --- | --- |
-| Ivan Seck Ali | To be confirmed by team |
-| Robel Teffera | To be confirmed by team |
-| Ryan Sunil | To be confirmed by team |
-| Bronson Pearl | To be confirmed by team |
+| Ivan Seck Ali | Product Owner & Lead Developer: product blueprint, full-stack MERN build, project planning, Jira organization |
+| Robel Teffera | Developer |
+| Ryan Sunil | QA & Test Lead: unit, component, API and Cypress AI end-to-end testing, regression testing, Lighthouse performance analysis |
+| Bronson Pearl | DevOps Lead: GitHub repository, Jira board, MongoDB Atlas, Render deployment, CI/CD |
 
 ## Technology stack
 
