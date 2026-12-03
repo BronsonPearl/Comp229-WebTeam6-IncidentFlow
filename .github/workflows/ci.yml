@@ -28,11 +28,12 @@ jobs:
       # don't download the Cypress app on the CI server, we only need it locally
       CYPRESS_INSTALL_BINARY: 0
     steps:
-      # get the code and set up Node 20 with npm caching
+      # get the code and set up Node 22 with npm caching
+      # (Node 22 is needed because the test script uses a "tests/**" glob that Node 20 doesn't support)
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
           cache-dependency-path: |
             package-lock.json
